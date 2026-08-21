@@ -1,0 +1,6 @@
+openpyxl>=3.1
+pytest>=8.0
+
+# OCR / multimodal recognition is deliberately not required in V1.
+# The intake workflow stores a traceable "待 AI 处理" draft until a real
+# recognition provider is configured.

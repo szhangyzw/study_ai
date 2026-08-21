@@ -1,0 +1,35 @@
+# Personal study data (never publish)
+化学/
+chemistry_images/
+_review_resized/
+初三化学学习档案_暑假化学.xlsx
+intake_data/uploads/
+intake_data/records.json
+web_data/chemistry_data.json
+
+# Python/browser build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Local secrets and environment
+.env
+.env.*
+*.pem
+*.key
+
+# Local temporary files
+/tmp/
+*.log
+
+# Legacy local-only extraction scripts
+import_round2_*.py
+fix_round2_*.py
+rebuild_round2_ledger_clean.py
+add_round2_ledger.py
+prepare_round2_tracker.py
+mark_coverage.py
+update_remaining_records.py
+build_workbook.py
+化学学习小助手_原型.html
